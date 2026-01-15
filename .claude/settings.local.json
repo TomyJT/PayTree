@@ -1,0 +1,23 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(gradlew.bat clean:*)",
+      "Bash(./gradlew clean:*)",
+      "WebSearch",
+      "Bash(npm install:*)",
+      "Bash(npm run android:*)",
+      "Bash(./gradlew app:installDebug:*)",
+      "Bash(dir:*)",
+      "Bash(npx react-native-asset)",
+      "Bash(findstr:*)",
+      "Bash(del:*)",
+      "Bash(if exist .eslintrc.js del .eslintrc.js)",
+      "Bash(if not exist .vscode mkdir .vscode)",
+      "Bash(C:UserstomasAppDataLocalAndroidSdkplatform-toolsadb.exe devices)",
+      "Bash(adb devices:*)",
+      "Bash(emulator -list-avds:*)",
+      "Bash(./gradlew.bat app:installDebug -PreactNativeDevServerPort=8081)",
+      "Bash(C:UserstomasAppDataLocalAndroidSdkplatform-toolsadb.exe logcat *:S ReactNative:V ReactNativeJS:V)"
+    ]
+  }
+}
